@@ -1,2 +1,1 @@
-"# MiniProject1" 
 "# StudentResultManagementSystem" 
